@@ -1,0 +1,29 @@
+name: tickets_w33_test
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.7.3
+  intl: ^0.20.3
+  quick_actions: ^1.1.0
+  shared_preferences: ^2.5.5
+  video_player: ^2.13.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - assets/pictures/
+    - assets/events_resources/images/
+    - assets/events_resources/json/
